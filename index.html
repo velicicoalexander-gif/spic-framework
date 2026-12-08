@@ -3,67 +3,97 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Spic de Aur — Brutărie</title>
-  <link rel="stylesheet" href="css/spic-framework.css">
+  <title>Spic de Aur — Brutărie (Bootstrap)</title>
+  <!-- Framework CSS extern: Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Stilurile proprii brutăriei -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <header class="bara-sus">
-    <div class="marca">🥖 Spic de Aur</div>
-    <nav class="meniu-linkuri" aria-label="Navigare principală">
-      <a href="index.html">Acasă</a>
-      <a href="produse.html">Produse</a>
-      <a href="despre.html">Despre noi</a>
-      <a href="comenzi.html">Comenzi</a>
-    </nav>
-  </header>
+  <!-- Navbar Bootstrap responsive -->
+  <nav class="navbar navbar-expand-md bg-white border-bottom py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">🥖 Spic de Aur</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meniuPrincipal" aria-label="Deschide meniul">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="meniuPrincipal">
+        <ul class="navbar-nav gap-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Acasă</a></li>
+          <li class="nav-item"><a class="nav-link" href="produse.html">Produse</a></li>
+          <li class="nav-item"><a class="nav-link" href="despre.html">Despre noi</a></li>
+          <li class="nav-item"><a class="nav-link" href="comenzi.html">Comenzi</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
   <main>
-    <section class="sectiune">
-      <div class="container grila-2">
-        <div>
-          <h1>Pâine proaspătă, coaptă în fiecare dimineață</h1>
-          <p>Facem pâine cu maia, plăcinte de casă și patiserie caldă din făină locală.</p>
-          <a href="produse.html" class="buton">Vezi produsele</a>
+    <!-- Hero / Banner cu grila Bootstrap (row / col-md-6) -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-md-6">
+            <h1 class="fw-bold mb-3">Pâine proaspătă, coaptă în fiecare dimineață</h1>
+            <p class="text-secondary mb-4">Facem pâine cu maia, plăcinte de casă și patiserie caldă din făină locală.</p>
+            <a href="produse.html" class="btn btn-spic px-4 py-2">Vezi produsele</a>
+          </div>
+          <div class="col-md-6">
+            <img src="img/paine.jpg" alt="Pâine artizanală proaspătă" class="img-banner rounded-3">
+          </div>
         </div>
-        <img class="imagine-banner" src="img/paine.jpg" alt="Pâine artizanală proaspătă">
       </div>
     </section>
 
-    <section class="sectiune sectiune-deschisa">
+    <!-- Carduri Bootstrap (row-cols-1 row-cols-md-3) -->
+    <section class="py-5 bg-brutarie">
       <div class="container">
-        <h2 class="titlu-sectiune">Recomandările zilei</h2>
-        <div class="grila-3">
-          <article class="card">
-            <img class="imagine-card" src="img/paine.jpg" alt="Pâine cu maia">
-            <h3>Pâine cu maia</h3>
-            <p>Coajă crocantă și miez moale, fermentată natural.</p>
-            <span class="accent-text">38 lei</span>
-          </article>
+        <h2 class="text-center fw-bold mb-4">Recomandările zilei</h2>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <div class="card h-100 border">
+              <img src="img/paine.jpg" class="card-img-top img-card" alt="Pâine cu maia">
+              <div class="card-body">
+                <h3 class="h5 card-title">Pâine cu maia</h3>
+                <p class="card-text small text-secondary">Coajă crocantă și miez moale, fermentată natural.</p>
+                <span class="pret-spic">38 lei</span>
+              </div>
+            </div>
+          </div>
 
-          <article class="card">
-            <img class="imagine-card" src="img/patiserie.jpg" alt="Patiserie caldă">
-            <h3>Patiserie caldă</h3>
-            <p>Croissante și melci cu scorțișoară, scoși dimineața.</p>
-            <span class="accent-text">28 lei</span>
-          </article>
+          <div class="col">
+            <div class="card h-100 border">
+              <img src="img/patiserie.jpg" class="card-img-top img-card" alt="Patiserie caldă">
+              <div class="card-body">
+                <h3 class="h5 card-title">Patiserie caldă</h3>
+                <p class="card-text small text-secondary">Croissante și melci cu scorțișoară, scoși dimineața.</p>
+                <span class="pret-spic">28 lei</span>
+              </div>
+            </div>
+          </div>
 
-          <article class="card">
-            <img class="imagine-card" src="img/placinta.jpg" alt="Plăcintă cu brânză">
-            <h3>Plăcintă cu brânză</h3>
-            <p>Aluat fraged și brânză gustoasă, ca la bunica.</p>
-            <span class="accent-text">25 lei</span>
-          </article>
+          <div class="col">
+            <div class="card h-100 border">
+              <img src="img/placinta.jpg" class="card-img-top img-card" alt="Plăcintă cu brânză">
+              <div class="card-body">
+                <h3 class="h5 card-title">Plăcintă cu brânză</h3>
+                <p class="card-text small text-secondary">Aluat fraged și brânză gustoasă, ca la bunica.</p>
+                <span class="pret-spic">25 lei</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="subsol">
-    <p><strong>Spic de Aur</strong> · str. Pușkin 34 · Tel: 068 431 207</p>
-    <p>© 2026 Brutăria Spic de Aur</p>
+  <footer class="bg-subsol text-center py-4 small">
+    <p class="mb-1"><strong>Spic de Aur</strong> · str. Pușkin 34 · Tel: 068 431 207</p>
+    <p class="mb-0 opacity-75">© 2026 Brutăria Spic de Aur</p>
   </footer>
 
+  <!-- Scriptul JS Bootstrap pentru meniul mobil -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

@@ -4,57 +4,75 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Despre noi — Spic de Aur</title>
-  <link rel="stylesheet" href="css/spic-framework.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <header class="bara-sus">
-    <div class="marca">🥖 Spic de Aur</div>
-    <nav class="meniu-linkuri" aria-label="Navigare principală">
-      <a href="index.html">Acasă</a>
-      <a href="produse.html">Produse</a>
-      <a href="despre.html">Despre noi</a>
-      <a href="comenzi.html">Comenzi</a>
-    </nav>
-  </header>
+  <nav class="navbar navbar-expand-md bg-white border-bottom py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">🥖 Spic de Aur</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meniuPrincipal" aria-label="Deschide meniul">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="meniuPrincipal">
+        <ul class="navbar-nav gap-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Acasă</a></li>
+          <li class="nav-item"><a class="nav-link" href="produse.html">Produse</a></li>
+          <li class="nav-item"><a class="nav-link active" href="despre.html">Despre noi</a></li>
+          <li class="nav-item"><a class="nav-link" href="comenzi.html">Comenzi</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
   <main>
-    <section class="sectiune sectiune-deschisa">
-      <div class="container grila-2">
-        <img class="imagine-despre" src="img/brutar.jpg" alt="Brutar frământând aluatul">
-        <div>
-          <h1>Despre brutăria Spic de Aur</h1>
-          <p>Frământăm aluatul cu grijă în fiecare zi, folosind făină locală, maia naturală și coacere lentă.</p>
+    <section class="py-5 bg-brutarie">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-md-6">
+            <img src="img/brutar.jpg" alt="Brutar frământând aluatul" class="img-despre rounded-3">
+          </div>
+          <div class="col-md-6">
+            <h1 class="fw-bold mb-3">Despre brutăria Spic de Aur</h1>
+            <p class="text-secondary mb-0">Frământăm aluatul cu grijă în fiecare zi, folosind făină locală, maia naturală și coacere lentă.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="sectiune">
+    <section class="py-5">
       <div class="container">
-        <h2 class="titlu-sectiune">Principiile noastre</h2>
-        <div class="grila-3">
-          <div class="card">
-            <h3>Maia naturală</h3>
-            <p>Fără amelioratori artificiali, pentru un gust autentic și digestibilitate mai bună.</p>
+        <h2 class="text-center fw-bold mb-4">Principiile noastre</h2>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <div class="card h-100 p-3">
+              <h3 class="h5">Maia naturală</h3>
+              <p class="small text-secondary mb-0">Fără amelioratori artificiali, pentru un gust autentic și digestibilitate mai bună.</p>
+            </div>
           </div>
-          <div class="card">
-            <h3>Ingrediente locale</h3>
-            <p>Lucrăm cu furnizori locali pentru făină, lactate și umpluturi proaspete.</p>
+          <div class="col">
+            <div class="card h-100 p-3">
+              <h3 class="h5">Ingrediente locale</h3>
+              <p class="small text-secondary mb-0">Lucrăm cu furnizori locali pentru făină, lactate și umpluturi proaspete.</p>
+            </div>
           </div>
-          <div class="card">
-            <h3>Copt zilnic</h3>
-            <p>Scoatem primele tăvi din cuptor dis-de-dimineață, ca să fie mereu calde.</p>
+          <div class="col">
+            <div class="card h-100 p-3">
+              <h3 class="h5">Copt zilnic</h3>
+              <p class="small text-secondary mb-0">Scoatem primele tăvi din cuptor dis-de-dimineață, ca să fie mereu calde.</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="subsol">
-    <p><strong>Spic de Aur</strong> · str. Pușkin 34 · Tel: 068 431 207</p>
-    <p>© 2026 Brutăria Spic de Aur</p>
+  <footer class="bg-subsol text-center py-4 small">
+    <p class="mb-1"><strong>Spic de Aur</strong> · str. Pușkin 34 · Tel: 068 431 207</p>
+    <p class="mb-0 opacity-75">© 2026 Brutăria Spic de Aur</p>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

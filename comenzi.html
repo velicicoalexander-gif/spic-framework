@@ -4,46 +4,58 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Comenzi — Spic de Aur</title>
-  <link rel="stylesheet" href="css/spic-framework.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <header class="bara-sus">
-    <div class="marca">🥖 Spic de Aur</div>
-    <nav class="meniu-linkuri" aria-label="Navigare principală">
-      <a href="index.html">Acasă</a>
-      <a href="produse.html">Produse</a>
-      <a href="despre.html">Despre noi</a>
-      <a href="comenzi.html">Comenzi</a>
-    </nav>
-  </header>
+  <nav class="navbar navbar-expand-md bg-white border-bottom py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">🥖 Spic de Aur</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meniuPrincipal" aria-label="Deschide meniul">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="meniuPrincipal">
+        <ul class="navbar-nav gap-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Acasă</a></li>
+          <li class="nav-item"><a class="nav-link" href="produse.html">Produse</a></li>
+          <li class="nav-item"><a class="nav-link" href="despre.html">Despre noi</a></li>
+          <li class="nav-item"><a class="nav-link active" href="comenzi.html">Comenzi</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-  <main>
-    <section class="sectiune">
-      <div class="container">
-        <h1 class="titlu-sectiune">Comenzi rapide</h1>
-        <div class="grila-2">
-          <div class="card">
-            <h3>Ridicare din brutărie</h3>
-            <p>Pregătim pâinea și patiseria caldă pentru ora aleasă de tine, fără așteptare la coadă.</p>
-            <span class="accent-text">Str. Pușkin 34</span>
+  <main class="py-5">
+    <div class="container">
+      <h1 class="text-center fw-bold mb-4">Comenzi rapide</h1>
+      <div class="row row-cols-1 row-cols-md-2 g-4">
+        <div class="col">
+          <div class="card h-100 p-4">
+            <h2 class="h5">Ridicare din brutărie</h2>
+            <p class="text-secondary small">Pregătim pâinea și patiseria caldă pentru ora aleasă de tine, fără așteptare la coadă.</p>
+            <span class="pret-spic">Str. Pușkin 34</span>
           </div>
+        </div>
 
-          <div class="card">
-            <h3>Comenzi telefonice</h3>
-            <p>Sună-ne dimineața pentru pachete proaspete, plăcinte sau comenzi pentru evenimente.</p>
-            <a href="tel:068431207" class="buton">Sună: 068 431 207</a>
+        <div class="col">
+          <div class="card h-100 p-4">
+            <h2 class="h5">Comenzi telefonice</h2>
+            <p class="text-secondary small">Sună-ne dimineața pentru pachete proaspete, plăcinte sau comenzi pentru evenimente.</p>
+            <div>
+              <a href="tel:068431207" class="btn btn-spic">Sună: 068 431 207</a>
+            </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
   </main>
 
-  <footer class="subsol">
-    <p><strong>Spic de Aur</strong> · str. Pușkin 34 · Tel: 068 431 207</p>
-    <p>© 2026 Brutăria Spic de Aur</p>
+  <footer class="bg-subsol text-center py-4 small">
+    <p class="mb-1"><strong>Spic de Aur</strong> · str. Pușkin 34 · Tel: 068 431 207</p>
+    <p class="mb-0 opacity-75">© 2026 Brutăria Spic de Aur</p>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

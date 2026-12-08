@@ -1,29 +1,64 @@
-/* Stiluri specifice proiectului Brutăria Spic de Aur */
-.imagine-banner {
+/* Temă cromatică și dimensiuni imagini peste Bootstrap 5 */
+body {
+  background-color: #faf6f0;
+  color: #2f1b12;
+  overflow-x: hidden;
+}
+
+.bg-brutarie {
+  background-color: #f2e9dd;
+}
+
+.bg-subsol {
+  background-color: #2f1b12;
+  color: #f5ece2;
+}
+
+.btn-spic {
+  background-color: #a84317;
+  border-color: #a84317;
+  color: #ffffff;
+}
+
+.btn-spic:hover {
+  background-color: #82310e;
+  border-color: #82310e;
+  color: #ffffff;
+}
+
+.pret-spic {
+  color: #a84317;
+  font-weight: bold;
+}
+
+.img-banner {
   height: 300px;
-  border-radius: 10px;
+  width: 100%;
+  object-fit: cover;
 }
 
-.imagine-card {
+.img-card {
   height: 170px;
-  border-radius: 6px;
+  width: 100%;
+  object-fit: cover;
 }
 
-.imagine-despre {
+.img-despre {
   height: 250px;
-  border-radius: 10px;
+  width: 100%;
+  object-fit: cover;
 }
 
 @media (max-width: 768px) {
-  .imagine-banner {
+  .img-banner {
     height: 220px;
   }
 
-  .imagine-card {
+  .img-card {
     height: 190px;
   }
 
-  .imagine-despre {
+  .img-despre {
     height: 200px;
   }
 }
