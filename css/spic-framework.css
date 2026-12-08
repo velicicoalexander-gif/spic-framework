@@ -1,0 +1,193 @@
+/* Spic Mini-Framework v1.0 — Stiluri reutilizabile HTML + CSS */
+:root {
+  --culoare-fundal: #faf6f0;
+  --culoare-suprafata: #ffffff;
+  --culoare-accent-fundal: #f2e9dd;
+  --culoare-text: #2f1b12;
+  --culoare-text-secundar: #5c4d44;
+  --culoare-principala: #a84317;
+  --culoare-principala-hover: #82310e;
+  --culoare-bordura: #e6ddd2;
+  --latime-maxima: 1000px;
+  --raza-colt: 8px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--culoare-fundal);
+  color: var(--culoare-text);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.container {
+  max-width: var(--latime-maxima);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.sectiune {
+  padding: 48px 0;
+}
+
+.sectiune-deschisa {
+  background-color: var(--culoare-accent-fundal);
+}
+
+.titlu-sectiune {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 28px;
+}
+
+.bara-sus {
+  background-color: var(--culoare-suprafata);
+  border-bottom: 1px solid var(--culoare-bordura);
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.marca {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.meniu-linkuri {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.meniu-linkuri a {
+  text-decoration: none;
+  color: var(--culoare-text);
+  font-size: 14px;
+}
+
+.meniu-linkuri a:hover {
+  color: var(--culoare-principala);
+}
+
+.grila-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  align-items: center;
+}
+
+.grila-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.buton {
+  display: inline-block;
+  background-color: var(--culoare-principala);
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.buton:hover {
+  background-color: var(--culoare-principala-hover);
+}
+
+.card {
+  background-color: var(--culoare-suprafata);
+  border: 1px solid var(--culoare-bordura);
+  border-radius: var(--raza-colt);
+  padding: 14px;
+}
+
+.card h3 {
+  font-size: 17px;
+  margin: 12px 0 6px;
+}
+
+.card p {
+  font-size: 13px;
+  color: var(--culoare-text-secundar);
+  margin-bottom: 10px;
+}
+
+.accent-text {
+  font-weight: bold;
+  color: var(--culoare-principala);
+}
+
+.subsol {
+  background-color: var(--culoare-text);
+  color: #f5ece2;
+  text-align: center;
+  padding: 24px;
+  font-size: 13px;
+}
+
+.subsol p + p {
+  margin-top: 6px;
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .bara-sus {
+    padding: 14px 18px;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .meniu-linkuri {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .grila-2,
+  .grila-3 {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .sectiune {
+    padding: 36px 0;
+  }
+
+  .titlu-sectiune {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .marca {
+    font-size: 18px;
+  }
+
+  .meniu-linkuri a {
+    font-size: 13px;
+  }
+
+  .buton {
+    width: 100%;
+    text-align: center;
+  }
+}

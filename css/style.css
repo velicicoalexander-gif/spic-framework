@@ -1,0 +1,29 @@
+/* Stiluri specifice proiectului Brutăria Spic de Aur */
+.imagine-banner {
+  height: 300px;
+  border-radius: 10px;
+}
+
+.imagine-card {
+  height: 170px;
+  border-radius: 6px;
+}
+
+.imagine-despre {
+  height: 250px;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .imagine-banner {
+    height: 220px;
+  }
+
+  .imagine-card {
+    height: 190px;
+  }
+
+  .imagine-despre {
+    height: 200px;
+  }
+}
